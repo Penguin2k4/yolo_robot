@@ -1,0 +1,10 @@
+# Đường dẫn gốc tới thư mục mới tạo
+path: E:/robot_yolo/my_dataset
+
+# Thư mục train
+train: images/train
+val: images/train
+
+# Tên class
+names:
+  0: Cube
